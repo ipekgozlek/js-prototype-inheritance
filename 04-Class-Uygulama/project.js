@@ -30,7 +30,7 @@ function deleteFilm(e) {
     console.log(e.target);
 }
 function addFilm(e) {
-    e.preventDefault(); //  Sayfanın yenilenmesini engeller
+    e.preventDefault(); // Film ekle butonuna bastığında otomatik Sayfanın yenilenmesini engeller
     const title = titleElement.value;
     const director = directorElement.value;
     const url = urlElement.value;
